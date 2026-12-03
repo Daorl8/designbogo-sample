@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>디자인보고인테리어 | 고양 · 일산 · 파주 아파트 리모델링</title>
+<meta name="description" content="고양시, 일산, 파주 지역 아파트 리모델링 디자인보고인테리어. 신원 · 삼송 · 도래울 단지별 시공 사례. 투명한 견적서 · 합리적인 가격 · 사후 관리. 경기 고양시 덕양구 신원로1길 26 1층." />
+<meta name="theme-color" content="#F3F2F0" />
+<link rel="canonical" href="https://designbogo-sample.lgt3232.workers.dev/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="디자인보고인테리어" />
+<meta property="og:title" content="디자인보고인테리어 · 합리적 견적, 꼼꼼한 시공" />
+<meta property="og:description" content="고양 · 일산 · 파주 아파트 리모델링. 신원 · 삼송 · 도래울 단지별 시공 사례." />
+<meta property="og:url" content="https://designbogo-sample.lgt3232.workers.dev/" />
+<meta property="og:image" content="https://designbogo-sample.lgt3232.workers.dev/og-designbogo.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:locale" content="ko_KR" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="favicon.png" type="image/png" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HomeAndConstructionBusiness",
+  "name": "디자인보고인테리어",
+  "url": "https://designbogo-sample.lgt3232.workers.dev/",
+  "image": "https://designbogo-sample.lgt3232.workers.dev/og-designbogo.jpg",
+  "telephone": "+82-10-2882-6161",
+  "address": { "@type": "PostalAddress", "streetAddress": "신원로1길 26 1층", "addressLocality": "고양시 덕양구", "addressRegion": "경기도", "addressCountry": "KR" },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "08:00", "closes": "20:00" }
+  ],
+  "areaServed": ["고양시", "일산", "파주"],
+  "sameAs": ["https://www.instagram.com/designbogo.in/", "https://blog.naver.com/jaesun_p"]
+}
+</script>
+<link rel="preload" as="font" type="font/woff2" href="db-grotesk-v01.woff2" crossorigin />
+<link rel="preload" as="image" href="db-hero.webp" />
+<script>document.documentElement.className+=' js';</script>
+<style>
+@font-face{ font-family:"DB Grotesk"; font-style:normal; font-weight:300 700; font-display:swap; src:url("db-grotesk-v01.woff2") format("woff2"); }
+@font-face{ font-family:"DB Sans"; font-style:normal; font-weight:300 700; font-display:swap; src:url("db-pretendard-v01.woff2") format("woff2"); }
+
+/* 디자인보고 · "Concrete Archive" — 로고 콘크리트 질감의 회색 + 흰 벽 + 우드 한 점 */
+:root{
+  --bg:#F3F2F0;
+  --band:#E7E5E1;       /* 콘크리트 띠 */
+  --card:#FBFAF9;
+  --ink:#1E1D1B;
+  --soft:#5E5A55;
+  --line:#D5D1CB;
+  --wood:#7E5F43;       /* 우드 포인트 · 라벨 · 선택 칩 */
+  --en:"DB Grotesk", "DB Sans", system-ui, sans-serif;
+  --sans:"DB Sans", system-ui, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --r:2px;
+  --gut:clamp(20px,5vw,56px);
+}
+*,*::before,*::after{ box-sizing:border-box; }
+html{ -webkit-text-size-adjust:100%; }
+body{ margin:0; background:var(--bg); color:var(--ink); font-family:var(--sans); font-size:16px; line-height:1.75; letter-spacing:-.01em; word-break:keep-all; overflow-wrap:break-word; -webkit-font-smoothing:antialiased; }
+img{ display:block; max-width:100%; height:auto; }
+a{ color:inherit; text-decoration:none; }
+button{ font:inherit; color:inherit; }
+p{ margin:0; }
+h1,h2,h3{ margin:0; }
+.nw{ white-space:nowrap; }
+.wrap{ width:100%; max-width:1240px; margin:0 auto; padding:0 var(--gut); }
+section[id]{ scroll-margin-top:112px; }
+:focus-visible{ outline:2px solid var(--ink); outline-offset:3px; }
+.skip{ position:absolute; left:-9999px; top:8px; background:var(--ink); color:#fff; padding:8px 12px; z-index:300; }
+.skip:focus{ left:8px; }
+
+/* 버튼 */
+.btn{ display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:48px; padding:.8em 1.4em; border:1px solid var(--ink); border-radius:var(--r); font-size:.95rem; font-weight:600; transition:background .2s ease, color .2s ease; }
+.btn.dark{ background:var(--ink); color:#fff; }
+.btn.line{ background:transparent; }
+@media (hover:hover){ .btn.dark:hover{ background:#3A3835; } .btn.line:hover{ background:var(--ink); color:#fff; } }
+.btns{ display:flex; flex-wrap:wrap; gap:10px; }
+
+/* 헤더 */
+.site-head{ position:sticky; top:0; z-index:50; background:var(--bg); border-bottom:1px solid var(--line); }
+.site-head .bar{ display:flex; align-items:center; justify-content:space-between; gap:16px; height:66px; }
+.logo img{ width:132px; height:auto; }
+.nav{ display:flex; align-items:center; gap:clamp(14px,1.8vw,30px); }
+.nav a:not(.btn){ font-family:var(--en); font-weight:500; font-size:.86rem; letter-spacing:.06em; text-transform:uppercase; color:var(--soft); white-space:nowrap; }
+@media (hover:hover){ .nav a:not(.btn):hover{ color:var(--ink); } }
+.nav .btn{ min-height:40px; padding:.45em 1em; font-size:.86rem; white-space:nowrap; }
+.snav{ display:flex; gap:20px; overflow-x:auto; padding:0 var(--gut) 10px; scrollbar-width:none; }
+.snav::-webkit-scrollbar{ display:none; }
+.snav a{ flex:none; font-family:var(--en); font-weight:500; font-size:.78rem; letter-spacing:.08em; text-transform:uppercase; color:var(--soft); }
+
+/* 섹션 머리 */
+.sec{ padding:clamp(80px,11vw,136px) 0 0; }
+.band{ background:var(--band); padding-bottom:clamp(80px,11vw,136px); margin-top:clamp(80px,11vw,136px); }
+.head{ display:grid; gap:12px; margin-bottom:clamp(30px,4.5vw,52px); }
+.label{ font-family:var(--en); font-weight:600; font-size:.76rem; letter-spacing:.18em; text-transform:uppercase; color:var(--wood); }
+.head h2{ font-family:var(--en); font-weight:500; font-size:clamp(2.3rem,6.4vw,4.4rem); line-height:1; letter-spacing:-.03em; }
+.head p:not([class]){ color:var(--soft); max-width:36em; }
+
+/* 히어로 */
+.hero{ padding:clamp(28px,5vw,64px) 0 0; }
+.hero .grid{ display:grid; gap:28px; align-items:end; }
+.hero h1{ font-weight:700; font-size:clamp(2.4rem,7vw,4.6rem); line-height:1.12; letter-spacing:-.04em; margin-top:16px; }
+.hero .lead{ margin-top:20px; font-size:clamp(1.02rem,2.2vw,1.12rem); color:var(--soft); max-width:28em; }
+.hero .btns{ margin-top:28px; }
+.hero figure{ margin:0; }
+.hero figure img{ width:100%; aspect-ratio:4/3; object-fit:cover; border-radius:var(--r); }
+.hero figcaption{ margin-top:8px; font-size:.8rem; color:var(--soft); }
+.beliefs{ margin-top:clamp(40px,6vw,72px); display:grid; border-top:1px solid var(--ink); }
+.belief{ display:grid; grid-template-columns:auto 1fr; gap:4px 16px; align-items:baseline; padding:18px 0; border-bottom:1px solid var(--line); }
+.belief .no{ font-family:var(--en); font-weight:500; font-size:.9rem; color:var(--wood); }
+.belief h3{ font-size:1.12rem; font-weight:700; }
+.quote{ margin-top:22px; font-size:clamp(1.05rem,2.4vw,1.25rem); font-weight:600; }
+.quote small{ display:block; margin-top:6px; font-size:.86rem; font-weight:400; color:var(--soft); }
+
+/* 단지별 사례 */
+.chips{ display:flex; flex-wrap:wrap; gap:8px; margin-bottom:22px; }
+.chip{ padding:.5em 1em; border:1px solid var(--line); border-radius:var(--r); background:var(--card); font-size:.9rem; cursor:pointer; }
+.chip[aria-pressed="true"]{ background:var(--wood); border-color:var(--wood); color:#fff; font-weight:600; }
+@media (hover:hover){ .chip:hover{ border-color:var(--ink); } }
+.count{ font-size:.86rem; color:var(--soft); margin-bottom:12px; }
+.cases{ list-style:none; margin:0; padding:0; border-top:1px solid var(--ink); }
+.case{ display:grid; gap:4px 20px; padding:20px 0; border-bottom:1px solid var(--line); }
+.case.hide{ display:none; }
+.case .area{ font-family:var(--en); font-weight:500; font-size:.78rem; letter-spacing:.08em; text-transform:uppercase; color:var(--wood); }
+.case h3{ font-size:1.14rem; font-weight:700; line-height:1.4; }
+.case .meta{ font-size:.88rem; color:var(--soft); }
+.case .note{ font-size:.94rem; }
+.case h3, .case .note, .quote small, .step p, .info dd, .info small, .hero .lead{ text-wrap:balance; }
+.case .go{ font-size:.88rem; font-weight:600; text-decoration:underline; text-decoration-color:var(--line); text-underline-offset:4px; align-self:start; white-space:nowrap; }
+@media (hover:hover){ .case .go:hover{ text-decoration-color:var(--ink); } }
+.spaces{ margin-top:28px; font-size:.92rem; color:var(--soft); }
+
+/* 시공 사진 */
+.works{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(8px,1.2vw,14px); }
+.works img{ width:100%; aspect-ratio:4/3; object-fit:cover; border-radius:var(--r); }
+.works-note{ margin-top:16px; font-size:.86rem; color:var(--soft); }
+
+/* 진행 */
+.steps{ list-style:none; margin:0; padding:0; display:grid; gap:12px; }
+.step{ background:var(--card); border:1px solid var(--line); border-radius:var(--r); padding:22px; }
+.step .no{ font-family:var(--en); font-weight:500; font-size:1.6rem; line-height:1; color:var(--wood); }
+.step h3{ margin-top:12px; font-size:1.06rem; font-weight:700; }
+.step p:not([class]){ margin-top:6px; font-size:.94rem; color:var(--soft); }
+
+/* 오시는 길 */
+.visit{ display:grid; gap:30px; }
+.info{ margin:0; border-top:1px solid var(--ink); }
+.info .row{ display:grid; grid-template-columns:76px 1fr; gap:12px; padding:15px 0; border-bottom:1px solid var(--line); align-items:baseline; }
+.info dt{ font-size:.86rem; color:var(--soft); }
+.info dd{ margin:0; }
+.info dd small{ display:block; margin-top:2px; font-size:.86rem; color:var(--soft); }
+.visit .btns{ margin-top:24px; }
+.mapframe{ width:100%; aspect-ratio:4/3; border:0; display:block; background:var(--band); border-radius:var(--r); }
+
+/* 푸터 */
+.foot{ margin-top:clamp(90px,12vw,140px); border-top:1px solid var(--ink); padding:40px 0 120px; font-size:.86rem; color:var(--soft); }
+.foot .wrap{ display:grid; gap:18px; }
+.foot img{ width:120px; }
+.foot p{ margin:0 0 6px; }
+.foot a{ text-decoration:underline; text-decoration-color:var(--line); text-underline-offset:3px; }
+
+/* 하단 바 */
+.quick{ position:fixed; left:0; right:0; bottom:0; z-index:60; display:grid; grid-template-columns:1.4fr 1fr 1fr; background:var(--ink); padding-bottom:env(safe-area-inset-bottom); }
+.quick a{ color:#fff; text-align:center; padding:16px 6px; font-size:.92rem; font-weight:600; border-left:1px solid #3A3835; }
+.quick a:first-child{ border-left:0; background:var(--wood); }
+.quick :focus-visible{ outline-color:#fff; outline-offset:-4px; }
+
+/* 리빌 */
+.js .reveal{ opacity:0; transform:translateY(18px); transition:opacity .8s ease, transform .8s ease; }
+.js .reveal.is-in{ opacity:1; transform:none; }
+@media (prefers-reduced-motion:reduce){ .js .reveal{ transform:none; transition:opacity .4s ease; } }
+
+@media (min-width:640px){
+  .steps{ grid-template-columns:1fr 1fr; }
+}
+@media (min-width:900px){
+  section[id]{ scroll-margin-top:78px; }
+  .snav{ display:none; }
+  .hero .grid{ grid-template-columns:.9fr 1.1fr; gap:clamp(40px,6vw,88px); }
+  .beliefs{ grid-template-columns:repeat(3,1fr); border-top:0; }
+  .belief{ border-top:1px solid var(--ink); border-bottom:0; padding:18px 24px 0 0; }
+  .case{ grid-template-columns:150px 1fr auto; }
+  .case .area{ grid-row:1 / span 3; padding-top:4px; }
+  .case .go{ grid-column:3; grid-row:1 / span 3; align-self:center; }
+  .works{ grid-template-columns:repeat(4,minmax(0,1fr)); }
+  .steps{ grid-template-columns:repeat(4,1fr); }
+  .visit{ grid-template-columns:1fr 1.1fr; gap:clamp(40px,6vw,88px); align-items:center; }
+  .foot{ padding-bottom:48px; }
+  .foot .wrap{ grid-template-columns:auto 1fr; gap:60px; align-items:start; }
+  .quick{ display:none; }
+}
+@media (max-width:899.98px){ .nav a:not(.btn){ display:none; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="site-head">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="디자인보고인테리어 처음으로"><img src="db-logo-text-v01.webp" alt="디자인보고 INTERIOR DESIGN" width="431" height="138" /></a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="#projects">Projects</a><a href="#works">Works</a><a href="#process">Process</a><a href="#visit">Visit</a>
+      <a class="btn dark" href="https://talk.naver.com/w4wkup" target="_blank" rel="noopener">톡톡 상담</a>
+    </nav>
+  </div>
+  <nav class="snav" aria-label="섹션 바로가기">
+    <a href="#projects">Projects</a><a href="#works">Works</a><a href="#process">Process</a><a href="#visit">Visit</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-h">
+    <div class="wrap">
+      <div class="grid">
+        <div class="reveal">
+          <p class="label">Goyang · Ilsan · Paju</p>
+          <h1 id="hero-h">합리적 견적,<br />꼼꼼한 시공.</h1>
+          <p class="lead">고양시, 일산, 파주 지역 아파트 리모델링 <span class="nw">전문업체 디자인보고인테리어입니다.</span></p>
+          <div class="btns">
+            <a class="btn dark" href="https://talk.naver.com/w4wkup" target="_blank" rel="noopener">네이버 톡톡 상담</a>
+            <a class="btn line" href="tel:01028826161">전화 010-2882-6161</a>
+          </div>
+        </div>
+        <figure class="reveal">
+          <img src="db-hero.webp" alt="우물천장 간접조명이 켜진 거실, 큰 창 너머로 단지가 보이는 시공 사진" width="1600" height="1200" fetchpriority="high" />
+          <figcaption>디자인보고 시공 현장</figcaption>
+        </figure>
+      </div>
+      <div class="beliefs">
+        <div class="belief reveal"><span class="no">01</span><h3>투명한 견적서</h3></div>
+        <div class="belief reveal"><span class="no">02</span><h3>합리적인 가격</h3></div>
+        <div class="belief reveal"><span class="no">03</span><h3>사후 관리</h3></div>
+      </div>
+      <p class="quote reveal">'나는 나에게 인테리어를 맡길 것인가?'<small>라는 질문을 매 현장에 갈 때마다 스스로 물어봅니다. — 박재선 대표</small></p>
+    </div>
+  </section>
+
+  <section class="sec band" id="projects" aria-labelledby="projects-h">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="label">Projects</p>
+        <h2 id="projects-h">Projects by complex</h2>
+        <p>우리 단지 시공 사례를 찾아보세요. 자세한 과정은 블로그 글에 있어요.</p>
+      </div>
+      <div class="chips" role="group" aria-label="지역으로 거르기">
+        <button class="chip" type="button" data-f="all" aria-pressed="true">전체</button>
+        <button class="chip" type="button" data-f="sinwon" aria-pressed="false">고양 신원</button>
+        <button class="chip" type="button" data-f="samsong" aria-pressed="false">삼송 · 원흥</button>
+        <button class="chip" type="button" data-f="doraeul" aria-pressed="false">도래울</button>
+        <button class="chip" type="button" data-f="seoul" aria-pressed="false">서울 · 김포</button>
+        <button class="chip" type="button" data-f="shop" aria-pressed="false">상업 공간</button>
+      </div>
+      <p class="count" id="count" aria-live="polite"></p>
+      <ul class="cases" id="cases">
+        <li class="case" data-a="sinwon"><span class="area">Sinwon</span><h3>신원동 우남퍼스트 아파트 리모델링</h3><p class="note">디아망 크림화이트와 한솔 무이네화이트의 차분한 베이스에 한솔 베르겐오크컬러를 포인트로</p><p class="meta">2026. 6. · 곡면 유리 파티션</p><a class="go" href="https://m.blog.naver.com/jaesun_p/224319006671" target="_blank" rel="noopener">블로그에서 보기</a></li>
+        <li class="case" data-a="sinwon"><span class="area">Sinwon</span><h3>신원동 동일1차 30평대 리모델링</h3><p class="note">구조 변경 없이 설계의 차이로 분위기를 완성한 현장</p><p class="meta">2026. 2. · 30평대</p><a class="go" href="https://m.blog.naver.com/jaesun_p/224183510431" target="_blank" rel="noopener">블로그에서 보기</a></li>
+        <li class="case" data-a="sinwon"><span class="area">Sinwon</span><h3>신원마을 9단지 호반베르디움 32평 타워형</h3><p class="note">주방 대면형 구조 변경 + 시스템에어컨 + 붙박이장 수납 강화</p><p class="meta">2026. 2. · 32평</p><a class="go" href="https://m.blog.naver.com/jaesun_p/224168626591" target="_blank" rel="noopener">블로그에서 보기</a></li>
+        <li class="case" data-a="sinwon"><span class="area">Sinwon</span><h3>신원동 동일스위트1차(7단지) 인테리어</h3><p class="note">구조는 그대로 두고 ‘분위기’와 ‘완성도’에 집중한 현장</p><p class="meta">2025. 12. · 웜톤 · 오픈형 우드 선반</p><a class="go" href="https://m.blog.naver.com/jaesun_p/224109511639" target="_blank" rel="noopener">블로그에서 보기</a></li>
+        <li class="case" data-a="sinwon"><span class="area">Sinwon</span><h3>신원동 동일스위트2차 전체 리모델링</h3><p class="note">한솔 샤멋그레이 바닥과 디아망 회벽화이트 컬러의 중심으로</p><p class="meta">2025. 10. · 뉴트럴 인테리어</p><a class="go" href="https://m.blog.naver.com/jaesun_p/224034237557" target="_blank" rel="noopener">블로그에서 보기</a></li>
+        <li class="case" data-a="sinwon"><span class="area">Sinwon</span><h3>신원마을 우림 5단지 인테리어 시공</h3><p class="note">화이트가 주는 깔끔함에 따뜻한 무드를 더해</p><p class="meta">2025. 9. · 38평 · 웜 화이트</p><a class="go" href="https://m.blog.naver.com/jaesun_p/224024456511" target="_blank" rel="noopener">블로그에서 보기</a></li>
+        <li class="case" data-a="doraeul"><span class="area">Doraeul</span><h3>도래울6단지 전체 리모델링</h3><p class="note">조명 중심 설계 · 뉴트럴 톤 · 개방감 확장</p><p class="meta">2025. 11. · 30평대</p><a class="go" href="https://m.blog.naver.com/jaesun_p/224091321986" target="_blank" rel="noopener">블로그에서 보기</a></li>
+        <li class="case" data-a="doraeul"><span class="area">Doraeul</span><h3>도래울3단지 인테리어공사</h3><p class="note">화이트와 우드의 조화, 은은한 조명 톤</p><p class="meta">2025. 10. · 화이트 &amp; 우드</p><a class="go" href="https://m.blog.naver.com/jaesun_p/224047303775" target="_blank" rel="noopener">블로그에서 보기</a></li>
+        <li class="case" data-a="doraeul"><span class="area">Doraeul</span><h3>도래울센트럴더힐 홈스타일링 · 부분시공</h3><p class="note">도배, 조명, 싱크대 부분변경, 필름 공정</p><p class="meta">2024. 7. · 부분 공사</p><a class="go" href="https://m.blog.naver.com/jaesun_p/223524999109" target="_blank" rel="noopener">블로그에서 보기</a></li>
+        <li class="case" data-a="samsong"><span class="area">Samsong</span><h3>삼송동일스위트2차 인테리어</h3><p class="note">웜화이트 디자인에 우드 포인트</p><p class="meta">2025. 2. · 30평</p><a class="go" href="https://m.blog.naver.com/jaesun_p/223745990678" target="_blank" rel="noopener">블로그에서 보기</a></li>
+        <li class="case" data-a="samsong"><span class="area">Samsong</span><h3>삼송힐스테이트아파트 인테리어</h3><p class="note">도배, 마루, 씽크, 탄성코트, 욕실기구</p><p class="meta">2024. 12. · 매일 현장 상황 보고</p><a class="go" href="https://m.blog.naver.com/jaesun_p/223709204082" target="_blank" rel="noopener">블로그에서 보기</a></li>
+        <li class="case" data-a="samsong"><span class="area">Wonheung</span><h3>삼송리슈빌센트럴파크 부분 공사</h3><p class="note">문제 없는 부분은 그대로 살리면서 디자인적인 변화에 초점</p><p class="meta">2024. 11. · 29평 · 무몰딩</p><a class="go" href="https://m.blog.naver.com/jaesun_p/223677754366" target="_blank" rel="noopener">블로그에서 보기</a></li>
+        <li class="case" data-a="seoul"><span class="area">Seongsu</span><h3>성수동 강변건영 리모델링</h3><p class="note">한강 뷰를 담은 미니멀 화이트&amp;우드</p><p class="meta">2026. 4. · TV 매립 · 우물천장 · 실링팬</p><a class="go" href="https://m.blog.naver.com/jaesun_p/224259047533" target="_blank" rel="noopener">블로그에서 보기</a></li>
+        <li class="case" data-a="seoul"><span class="area">Junggye</span><h3>중계현대2차 인테리어</h3><p class="note">1991년에 지어진 오래된 아파트</p><p class="meta">2024. 11. · 30평</p><a class="go" href="https://m.blog.naver.com/jaesun_p/223667216667" target="_blank" rel="noopener">블로그에서 보기</a></li>
+        <li class="case" data-a="seoul"><span class="area">Mangwon</span><h3>마포구 망원동 함성드림빌</h3><p class="note">2004년에 지어진 20년된 아파트</p><p class="meta">2024. 10. · 32평</p><a class="go" href="https://m.blog.naver.com/jaesun_p/223633476040" target="_blank" rel="noopener">블로그에서 보기</a></li>
+        <li class="case" data-a="seoul"><span class="area">Gimpo</span><h3>김포 오스타파라곤 인테리어</h3><p class="note">누수 피해로 인해 오염된 마감재들을 교체</p><p class="meta">2024. 9. · 44평 · 4인가족</p><a class="go" href="https://m.blog.naver.com/jaesun_p/223590454571" target="_blank" rel="noopener">블로그에서 보기</a></li>
+        <li class="case" data-a="shop"><span class="area">Shop</span><h3>삼송역 한복 매장 리뉴얼</h3><p class="note">동선 재구성 + 조명 업그레이드 + 톤 리뉴얼</p><p class="meta">2025. 11. · 상업 공간</p><a class="go" href="https://m.blog.naver.com/jaesun_p/224074926529" target="_blank" rel="noopener">블로그에서 보기</a></li>
+        <li class="case" data-a="shop"><span class="area">Cafe</span><h3>이태원 커피숍 인테리어</h3><p class="note">높은 천정고로 개방감이 매우 좋은 공간</p><p class="meta">2024. 5. · 화장실 신설 · 공조시스템 · 집기류</p><a class="go" href="https://m.blog.naver.com/jaesun_p/223446720729" target="_blank" rel="noopener">블로그에서 보기</a></li>
+        <li class="case" data-a="shop"><span class="area">Academy</span><h3>강남 학원 인테리어 리뉴얼</h3><p class="note">운영중인 건축학원 인테리어</p><p class="meta">2024. 4. · 교육 공간</p><a class="go" href="https://m.blog.naver.com/jaesun_p/223413769391" target="_blank" rel="noopener">블로그에서 보기</a></li>
+        <li class="case" data-a="shop"><span class="area">Pension</span><h3>강화도 펜션 수영장공사</h3><p class="note">기존 펜션 컨셉에 어울리는 수영장공사</p><p class="meta">2024. 7. · 숙박 시설</p><a class="go" href="https://m.blog.naver.com/jaesun_p/223515922731" target="_blank" rel="noopener">블로그에서 보기</a></li>
+      </ul>
+      <p class="spaces">주거 공간부터 상업 공간, <span class="nw">사무실까지!</span></p>
+    </div>
+  </section>
+
+  <section class="sec" id="works" aria-labelledby="works-h">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="label">Works</p>
+        <h2 id="works-h">Finished spaces</h2>
+        <p>디자인보고가 시공한 현장 사진이에요.</p>
+      </div>
+      <div class="works">
+        <img class="reveal" loading="lazy" src="db-w01.webp" alt="커튼과 간접조명이 있는 거실" width="1000" height="750" />
+        <img class="reveal" loading="lazy" src="db-w02.webp" alt="실링팬과 간접조명이 있는 밝은 거실" width="1000" height="750" />
+        <img class="reveal" loading="lazy" src="db-w03.webp" alt="창 너머 전망이 보이는 간접조명 거실" width="1000" height="750" />
+        <img class="reveal" loading="lazy" src="db-w04.webp" alt="소파가 놓인 넓은 거실" width="1000" height="750" />
+        <img class="reveal" loading="lazy" src="db-w05.webp" alt="실링팬과 라인 간접조명 천장" width="1000" height="750" />
+        <img class="reveal" loading="lazy" src="db-w06.webp" alt="다이닝 테이블이 있는 밝은 거실" width="1000" height="750" />
+        <img class="reveal" loading="lazy" src="db-w07.webp" alt="식탁과 소파가 있는 거실" width="1000" height="750" />
+        <img class="reveal" loading="lazy" src="db-w08.webp" alt="TV 벽과 간접조명이 있는 거실" width="1000" height="750" />
+        <img class="reveal" loading="lazy" src="db-w09.webp" alt="회색 아일랜드가 있는 주방" width="1000" height="750" />
+        <img class="reveal" loading="lazy" src="db-w10.webp" alt="우드 하부장이 있는 일자형 주방" width="1000" height="750" />
+        <img class="reveal" loading="lazy" src="db-w11.webp" alt="원형 식탁이 있는 화이트 주방" width="1000" height="750" />
+        <img class="reveal" loading="lazy" src="db-w12.webp" alt="대리석 무늬 상판의 아일랜드 주방" width="1000" height="750" />
+        <img class="reveal" loading="lazy" src="db-w13.webp" alt="화이트 주방과 거실이 이어진 공간" width="1000" height="750" />
+        <img class="reveal" loading="lazy" src="db-w14.webp" alt="우드 프레임 유리문이 있는 복도" width="1000" height="750" />
+        <img class="reveal" loading="lazy" src="db-w15.webp" alt="곡면 유리 파티션이 있는 공간" width="1000" height="750" />
+        <img class="reveal" loading="lazy" src="db-w16.webp" alt="긴 창과 책상이 있는 교육 공간" width="1000" height="750" />
+      </div>
+      <p class="works-note">더 많은 현장은 인스타그램 <a href="https://www.instagram.com/designbogo.in/" target="_blank" rel="noopener" style="text-decoration:underline">@designbogo.in</a>에서.</p>
+    </div>
+  </section>
+
+  <section class="sec band" id="process" aria-labelledby="process-h">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="label">Process</p>
+        <h2 id="process-h">How we work</h2>
+      </div>
+      <ol class="steps">
+        <li class="step reveal"><span class="no">01</span><h3>대표 직접 상담</h3><p>모든 상담을 대표인 제가 진행하고 있습니다.</p></li>
+        <li class="step reveal"><span class="no">02</span><h3>투명한 견적서</h3><p>알기 쉬운 용어로 설명해 드려요.</p></li>
+        <li class="step reveal"><span class="no">03</span><h3>매일의 현장보고</h3><p>매일의 현장보고는 선택이 아닌 <span class="nw">필수!!입니다</span></p></li>
+        <li class="step reveal"><span class="no">04</span><h3>사후 관리</h3><p>상담부터 사후관리까지 직접 <span class="nw">현장 관리</span></p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sec" id="visit" aria-labelledby="visit-h" style="padding-bottom:0">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="label">Visit</p>
+        <h2 id="visit-h">Find us</h2>
+      </div>
+      <div class="visit">
+        <div class="reveal">
+          <dl class="info">
+            <div class="row"><dt>주소</dt><dd>경기 고양시 덕양구 신원로1길 26 1층</dd></div>
+            <div class="row"><dt>찾는 길</dt><dd>원흥역(3호선) 7번 출구에서 999번 버스를 타신 후 '신원마을 6단지' 정류장에 내리시면 됩니다.<small>내리신 이후 GS25시 편의점 골목으로 들어오신 후 '앞선동물병원' 방향으로 120m 이동하시면 왼편에 위치하고 있습니다.</small></dd></div>
+            <div class="row"><dt>시간</dt><dd>매일 08:00 - 20:00<small>일요일 예약상담가능</small></dd></div>
+            <div class="row"><dt>전화</dt><dd><a href="tel:01028826161">010-2882-6161</a></dd></div>
+          </dl>
+          <div class="btns">
+            <a class="btn dark" href="https://talk.naver.com/w4wkup" target="_blank" rel="noopener">네이버 톡톡 상담</a>
+            <a class="btn line" href="https://map.naver.com/p/entry/place/1362683180" target="_blank" rel="noopener">네이버 지도</a>
+            <a class="btn line" href="tel:01028826161">전화하기</a>
+          </div>
+        </div>
+        <iframe class="mapframe reveal" src="https://www.google.com/maps?q=%EA%B2%BD%EA%B8%B0%20%EA%B3%A0%EC%96%91%EC%8B%9C%20%EB%8D%95%EC%96%91%EA%B5%AC%20%EC%8B%A0%EC%9B%90%EB%A1%9C1%EA%B8%B8%2026&amp;output=embed" title="디자인보고인테리어 위치 지도 · 경기 고양시 덕양구 신원로1길 26" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <img src="db-logo-v01.webp" alt="디자인보고 INTERIOR DESIGN" width="431" height="362" loading="lazy" />
+    <div>
+      <p>디자인보고인테리어 · 경기 고양시 덕양구 신원로1길 26 1층 · <a href="tel:01028826161">010-2882-6161</a></p>
+      <p><a href="https://talk.naver.com/w4wkup" target="_blank" rel="noopener">네이버 톡톡</a> · <a href="https://blog.naver.com/jaesun_p" target="_blank" rel="noopener">블로그</a> · <a href="https://www.instagram.com/designbogo.in/" target="_blank" rel="noopener">@designbogo.in</a></p>
+      <p>© 디자인보고인테리어</p>
+    </div>
+  </div>
+</footer>
+
+<nav class="quick" aria-label="빠른 연락">
+  <a href="https://talk.naver.com/w4wkup" target="_blank" rel="noopener">톡톡 상담</a>
+  <a href="tel:01028826161">전화</a>
+  <a href="https://blog.naver.com/jaesun_p" target="_blank" rel="noopener">블로그</a>
+</nav>
+
+<script>
+(function(){
+  /* 리빌 */
+  var items=[].slice.call(document.querySelectorAll('.reveal'));
+  var show=function(el){ el.classList.add('is-in'); };
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ show(e.target); io.unobserve(e.target); } }); }, {threshold:.06});
+    items.forEach(function(el){ io.observe(el); });
+  } else { items.forEach(show); }
+  setTimeout(function(){ items.forEach(show); }, 2400);
+
+  /* 지역 거르기 */
+  var chips=[].slice.call(document.querySelectorAll('.chip'));
+  var cases=[].slice.call(document.querySelectorAll('#cases .case'));
+  var count=document.getElementById('count');
+  function apply(f){
+    var n=0;
+    cases.forEach(function(c){ var on=(f==='all'||c.getAttribute('data-a')===f); c.classList.toggle('hide',!on); if(on) n++; });
+    chips.forEach(function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-f')===f ? 'true':'false'); });
+    count.textContent='시공 사례 '+n+'곳';
+  }
+  chips.forEach(function(b){ b.addEventListener('click', function(){ apply(b.getAttribute('data-f')); }); });
+  apply('all');
+
+  /* 앵커 이동(R-25) */
+  document.addEventListener('click',function(e){
+    var a=e.target.closest ? e.target.closest('a[href^="#"]') : null; if(!a) return;
+    var id=a.getAttribute('href'); if(id.length<2) return;
+    var el=document.querySelector(id); if(!el) return;
+    e.preventDefault();
+    var head=document.querySelector('.site-head'); var off=(head ? head.getBoundingClientRect().height : 0)+10;
+    var y0=window.pageYOffset, y1=(id==='#top') ? 0 : Math.max(0, el.getBoundingClientRect().top+y0-off);
+    var dur=650, s0=null, done=false;
+    function ease(p){ return p<.5 ? 4*p*p*p : 1-Math.pow(-2*p+2,3)/2; }
+    function stop(){ done=true; window.removeEventListener('wheel',stop); window.removeEventListener('touchstart',stop); }
+    function finish(){ stop(); if(id!=='#top'){ if(!el.hasAttribute('tabindex')){ el.setAttribute('tabindex','-1'); } el.focus({preventScroll:true}); } }
+    window.addEventListener('wheel',stop,{passive:true}); window.addEventListener('touchstart',stop,{passive:true});
+    function step(ts){ if(done) return; if(s0===null) s0=ts; var p=Math.min((ts-s0)/dur,1); window.scrollTo(0, y0+(y1-y0)*ease(p)); if(p<1){ requestAnimationFrame(step); } else { finish(); } }
+    requestAnimationFrame(step);
+    setTimeout(function(){ if(!done){ window.scrollTo(0,y1); finish(); } }, dur+300);
+    if(history.pushState){ history.pushState(null,'',id); }
+  });
+})();
+</script>
+</body>
+</html>
